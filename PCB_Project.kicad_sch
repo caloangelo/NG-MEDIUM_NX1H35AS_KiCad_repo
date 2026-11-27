@@ -170,10 +170,10 @@
 	)
 	(text "Secondary SDRAM"
 		(exclude_from_sim no)
-		(at 59.69 105.41 0)
+		(at 42.164 20.574 0)
 		(effects
 			(font
-				(size 3.81 3.81)
+				(size 3.048 3.048)
 				(thickness 0.762)
 				(bold yes)
 			)
@@ -194,7 +194,7 @@
 	)
 	(text "Main SDRAM"
 		(exclude_from_sim no)
-		(at 39.37 20.828 0)
+		(at 52.578 106.426 0)
 		(effects
 			(font
 				(size 3.81 3.81)
